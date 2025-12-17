@@ -1,0 +1,4 @@
+.env
+citations.db
+__pycache__/
+*.pyc
